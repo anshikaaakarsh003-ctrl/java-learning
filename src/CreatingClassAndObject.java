@@ -8,7 +8,7 @@ public class CreatingClassAndObject {
     public static void main(String[] args) {
     CreatingClassAndObject c=new CreatingClassAndObject();
     c.length=10;
-    c.breadth=5;
+    c.breadth=20;
         System.out.println(c.area());
     }
 }
